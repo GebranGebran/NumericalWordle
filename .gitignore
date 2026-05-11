@@ -1,0 +1,32 @@
+# Quartus generated output directories
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+
+# Quartus generated files
+*.rpt
+*.smsg
+*.summary
+*.sof
+*.pof
+*.jic
+*.rbf
+*.svf
+*.ttf
+*.pin
+*.qws
+*.bak
+
+# Timing analysis
+*.sdc.bak
+
+# Modelsim
+*.wlf
+transcript
+
+# OS files
+.DS_Store
+Thumbs.db
